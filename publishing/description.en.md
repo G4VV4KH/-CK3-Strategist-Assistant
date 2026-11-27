@@ -9,6 +9,10 @@
 - 🔴 Automatic recruitment is for single-player. Reorganization can permanently dismiss regiments without compensation.
 - 🔴 Mods replacing the same military or HUD windows need a compatibility patch.
 
+## Available compatibility patches
+
+- [[compatch] SA + NA](https://steamcommunity.com/sharedfiles/filedetails/?id=3846587662) — use Strategist Assistant and Nomad Autorefill in the same Military window.
+
 ## Summary
 
 Build an army for the wars around you. Strategist Assistant brings troop priorities, optional automatic recruitment, opponent information and claimant searches into CK3's Military window. You choose the budget and confirm diplomatic actions through the game's usual windows.
@@ -85,6 +89,7 @@ Include your game version, mod list, ruler, upkeep mode and a save or steps to r
 ### Compatibility patches
 
 - [[compatch] CAA + CA](https://steamcommunity.com/sharedfiles/filedetails/?id=3816373375) — use Council Assignment Automation and Council Autopilot together.
+- [[compatch] SA + NA](https://steamcommunity.com/sharedfiles/filedetails/?id=3846587662) — use Strategist Assistant and Nomad Autorefill in the same Military window.
 
 ## Credits
 
