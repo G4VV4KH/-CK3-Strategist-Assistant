@@ -1,5 +1,9 @@
 # Development and release notes
 
+## 0.1.3 for CK3 1.21.1
+
+Updated the military, recruitment and regiment windows and the HUD to the CK3 1.21.1 versions. Recruitment cost warnings, regiment sizes, trade and treasury controls now use the current game interfaces. The release was checked by static comparison with the installed game.
+
 The public title is **Strategist Assistant**. The internal runtime folder remains `maa_war_planner` so existing script identities and campaign data keep their names.
 
 ## Source and publication copy

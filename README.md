@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- 🟢 **Version 0.1.2** · Targets CK3 **1.21.0.3**.
+- 🟢 **Version 0.1.3** · Targets CK3 **1.21.1**.
 - 🟢 **Standalone:** no other mod required; normal DLC restrictions apply.
 - 🟢 Compare troops, review opponents and find useful claimants in the Military window.
 - 🟢 **Languages:** English, Russian, French, German, Spanish, Polish, Japanese, Korean and Simplified Chinese.
